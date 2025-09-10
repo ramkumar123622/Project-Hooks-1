@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@plugin '../hero.js';
+
+@source '.././node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+
+/* @layer base {
+  h1 {
+    @apply 2xl font-bold;
+  }
+  p {
+    @apply 2xl font-bold;
+  }
+} */
